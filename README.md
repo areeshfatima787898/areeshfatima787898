@@ -1,16 +1,24 @@
-## Hi there 👋
+Hi, I'm Areesh Fatima 👋
 
-<!--
-**areeshfatima787898/areeshfatima787898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Software Engineering Technology Student
 
-Here are some ideas to get you started:
+💻 Beginner C++ Programmer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+
+- C++ Programming
+- Web Development
+- Artificial Intelligence
+
+🚀 My Goals:
+
+- Build practical programming projects.
+- Improve my problem-solving skills.
+- Explore new technologies.
+- Grow as a Software Developer.
+
+📂 My First Project:
+
+- Student Result Management System (C++)
+
+✨ Always learning, exploring, and building something new!
